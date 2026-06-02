@@ -1,0 +1,39 @@
+# Tabular Deep Learning Benchmark
+
+Comparing classical ML models vs TabNet (Deep Learning) on three real-world tabular datasets.
+
+## Results
+
+| Dataset | Model | Metric | Score |
+|---|---|---|---|
+| California Housing | LinearRegression | R² | 0.576 |
+| California Housing | DecisionTree | R² | 0.623 |
+| California Housing | **TabNet** | **R²** | **0.689** |
+| Adult Income | LogisticRegression | Accuracy | 0.853 |
+| Adult Income | KNN | Accuracy | 0.813 |
+| Adult Income | DecisionTree | Accuracy | 0.814 |
+| Adult Income | **TabNet** | **Accuracy** | **0.854** |
+| Credit-g | LogisticRegression | Accuracy | 0.730 |
+| Credit-g | KNN | Accuracy | 0.740 |
+| Credit-g | DecisionTree | Accuracy | 0.700 |
+| Credit-g | **TabNet** | **Accuracy** | **0.715** |
+
+## Datasets
+- **California Housing** — Regression, 20640 samples (sklearn)
+- **Adult Income** — Classification, 30162 samples (UCI)
+- **OpenML Credit-g** — Classification, 1000 samples (OpenML #31)
+
+## Models
+- Classical ML: LinearRegression, LogisticRegression, KNN, DecisionTree
+- Deep Learning: TabNet (pytorch-tabnet)
+
+## Stack
+- Python 3.8
+- pandas, numpy, scikit-learn
+- pytorch-tabnet
+- matplotlib
+
+## Key Findings
+- TabNet outperforms classical models on California Housing (R²: 0.689 vs 0.623)
+- TabNet matches LogisticRegression on Adult Income (0.854 vs 0.853)
+- On small datasets (Credit-g), KNN slightly beats TabNet (0.740 vs 0.715)
